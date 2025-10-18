@@ -1,0 +1,9 @@
+{
+	"fps_report_rate": 6,
+	"palette": "engine/palettes/smm.pal",
+	"cart": "carts/mario.nes",
+	"write_enable": true,
+	"corrupt_amount": 100,
+	"scale": 1,
+	"pscale": 3
+}
